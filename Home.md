@@ -18,24 +18,24 @@ $ node
 
 ### Adding time together
 
-Create a variable. Save the new instance of Time Calculator into it.
+Create a variable. Save the new instance of Time Calculator into it:
 
 ```
 const calc = new TimeCalculator({}) // notice the empty object
 ```
 
-Check how much hours we have added up now.
+Check how much hours we have added up now:
 
 ```
 calc.hours
 ```
 
-You'll see 0. Let's add up time you worked on a project during a week.
+You'll see 0. Let's add up time you worked on a project during a week. Enter this:
 
 ```
 calc.add({ hours: 5, minutes: 20 })
 ```
 
-You'll see this: `> {hours: 5, minutes: 20}` - Time Calculator has its values updated and it returns it to you. Go on, add the rest of the week.
+And you'll get this: `> {hours: 5, minutes: 20}` - Time Calculator has its values updated and it returns them to you. Go on, add the rest of the week.
 
-You can Arrow Up ↑ to navigate through the history of your entered commands.
+*Note:* You can Arrow Up ↑ to navigate through the history of your entered command.
